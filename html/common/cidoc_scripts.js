@@ -664,7 +664,7 @@ function copyToClipboard(targetId) {
 		linkBase = window.location.origin + path + '#';	
 		targetName = targetId;
 	}
-	else if(window.location.href.indexOf("/echoes") !== -1  && window.location.href.indexOf("/html/") !== -1){
+	else if(window.location.href.indexOf("/hdto") !== -1  && window.location.href.indexOf("/html/") !== -1){
 		let path = window.location.pathname;
 
 		  // Remove trailing slash if present

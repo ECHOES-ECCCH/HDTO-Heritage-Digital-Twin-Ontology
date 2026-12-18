@@ -3,6 +3,10 @@ Descriptions and versioning of the HDTO
 
 Current version v. 1.1
 
+Namespace: http://ontology.culturalheritagecloud.eu/hdto/
+
+*(Formerly used namespace: http://isl.ics.forth.gr/ontology/echoes/)*
+
 Ontology specification document `documents\ontology\260529_ECHOES_The-Digital-Commons_D7.1.pdf` DOI: [10.5281/zenodo.20445938](https://zenodo.org/records/20445938)
 
 This repository includes:
